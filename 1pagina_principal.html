@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frieren wiki</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+
+
+    <style>
+        /* Barra de navegação */
+        nav {
+            background-color: #48278b;
+            border: 3px solid goldenrod;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 30px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: goldenrod;
+            text-decoration: underline;
+        }
+
+
+        body {
+            background-color: #b5cde0;
+            border: 4px solid goldenrod;
+            border-radius: 20px;
+            padding: 30px;
+        }
+
+        header {
+            background-color: rgb(236, 215, 95);
+            border-bottom: 4px solid #673fb6;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 9%;
+            margin: 30px;
+            padding: 10px;
+        }
+
+        .um {
+            background-color: #F4F2F7;
+            color: #48278b;
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+            width: 100%;
+            margin: 0 auto;
+            margin-bottom: 20px;
+            padding: 4px;
+        }
+
+        .imagem1 {
+            border-radius: 10px;
+            width: 720px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .primeiro {
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+            width: 720px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+
+        }
+
+        .introducao {
+            background-color: #F4F2F7;
+            color: #48278b;
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+            width: 80%;
+            margin: 20px;
+            padding: 4px;
+        }
+
+        .comentario {
+            background-color: #F4F2F7;
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+            margin: 20px;
+            padding: 4px;
+            width: 90%;
+        }
+
+        main {
+            background-color: #93aec4;
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+        }
+
+        .cor1 {
+            color: #9b191d;
+        }
+
+        .titulo1 {
+            margin: 25px;
+            color: #9b191d;
+        }
+
+        .personagens {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .sinopse {
+            background-color: #93aec4;
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+            margin: 20px;
+            padding: 15px;
+
+        }
+
+        .texto1 {
+            background-color: #F4F2F7;
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+            padding: 4px;
+        }
+
+        .dividir {
+            background-color: #F4F2F7;
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+            border-bottom: 5px solid #48278b;
+            width: 85%;
+            display: flex;
+            gap: 15px;
+            margin: 15px;
+            margin: 20px auto;
+        }
+
+        .img1 {
+            width: 20%;
+            border-radius: 10px;
+        }
+
+        .img2 {
+            width: 20%;
+            border-radius: 10px;
+        }
+
+        .img3 {
+            width: 20%;
+            border-radius: 10px;
+        }
+
+        .curiosidades {
+            background-color: #93aec4;
+            color: #48278b;
+            border: 4px solid goldenrod;
+            border-radius: 10px;
+            width: 70%;
+            margin: 20px;
+            padding: 4px;
+            margin: 40px auto;
+        }
+
+        .sim {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        footer {
+            color: white;
+            background-color: #b189e6;
+            border: 4px solid #f11920;
+            border-radius: 3px;
+            width: 30%;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .rodape {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#personagens">Personagens</a>
+        <a href="#sinopse">Sinopse</a>
+        <a href="#curiosidades">Curiosidades</a>
+    </nav>
+
+
+    <header id="inicio">
+        <div>
+            <div class="um">
+                <h1>Frieren: Beyond Journey's End (Sousou no Frieren)</h1>
+            </div>
+            <div>
+                <div class="primeiro">
+                    <img class="imagem1"
+                        src="https://m.media-amazon.com/images/S/pv-target-images/a80c9bb0e16e11138d646de24aa34881ced5ddbd842f1115cb0480f25af4a42d.png"
+                        alt="Capa anime Frieren">
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="introducao">
+                <h3>
+                    Frieren: Beyond Journey’s End é um anime japonês de fantasia e aventura que acompanha a trajetória
+                    da elfa maga Frieren após a derrota do Rei Demônio. A narrativa explora temas como a passagem do
+                    tempo, as relações humanas, a amizade e a valorização das experiências vividas.
+                </h3>
+            </div>
+            <div class="introducao">
+                <h3>
+                    Mangá: escrito por Kanehito Yamada e ilustrado por Tsukasa Abe, começou a ser publicado em abril de
+                    2020 na revista Weekly Shōnen Sunday. <br>
+                    Anime: produzido pelo estúdio Madhouse, estreou em 29 de setembro de 2023 e terminou sua primeira
+                    temporada em março de 2024, com 28 episódios.
+                </h3>
+            </div>
+        </div>
+    </header>
+
+
+
+    <main id="personagens">
+        <div class="titulo1">
+            <h2>Persongens Principais:</h2>
+        </div>
+
+        <div class="personagens">
+            <div class="comentario">
+                <h2 class="cor1">A Maga Frieren:</h2>
+                <p>Elfa maga com mais de mil anos, protagonista da história e integrante do grupo do Herói Himmel que
+                    derrotou o Rei Demônio.</p>
+                <a href="frieren.html">Mais sobre a Frieren</a>
+            </div>
+            <div class="comentario">
+                <h2 class="cor1">A Maga Fern:</h2>
+                <p>Jovem maga humana, órfã criada por Heiter e treinada por Frieren. É a parceira de viagem mais
+                    constante da elfa.</p>
+                <a href="fern.html">Mais sobre a Fern</a>
+            </div>
+            <div class="comentario">
+                <h2 class="cor1">O guerreiro Stark:</h2>
+                <p>Jovem guerreiro, discípulo do anão Eisen. Tem muita força, mas sofre com o medo e a insegurança.</p>
+                <a href="stark.html">Mais sobre o Stark</a>
+            </div>
+            <div class="comentario">
+                <h2 class="cor1">O clérigo Heiter:</h2>
+                <p>Clérigo humano do grupo do Herói, conhecido por beber, jogar e fazer piadas, mas muito gentil e
+                    sábio.</p>
+                <a href="heiter.html">Mais sobre o Heiter</a>
+            </div>
+            <div class="comentario">
+                <h2 class="cor1">O anão guerreiro Eisen:</h2>
+                <p>Anão guerreiro, forte e muito resistente, que também fez parte do grupo do Herói e foi mestre de
+                    Stark.</p>
+                <a href="eisen.html">Mais sobre o Eisen</a>
+            </div>
+            <div class="comentario">
+                <h2 class="cor1">O Herói Himmel:</h2>
+                <p>Herói humano que liderou o grupo que derrotou o Rei Demônio. Gentil, confiante e vaidoso, é a base
+                    emocional da história.</p>
+                <a href="himmel.html">Mais sobre o Himmel</a>
+            </div>
+        </div>
+    </main>
+
+    <section id="sinopse" class="sinopse">
+        <div>
+            <h2 class="cor1">Sinópse:</h2>
+        </div>
+        <div class="texto1">
+            <p>Frieren e a Jornada para o Além (Sousou no Frieren) é um anime de fantasia e aventura que apresenta uma
+                perspectiva diferente das histórias tradicionais sobre heróis e grandes jornadas. <br>
+                Após derrotarem o Rei Demônio, o grupo de heróis finalmente retorna vitorioso, encerrando uma longa
+                aventura que durou dez anos. Entre eles está Frieren, uma maga elfa que possui uma expectativa de vida
+                extremamente longa. <br>
+                Porém, enquanto seus antigos companheiros envelhecem e seguem suas vidas, Frieren percebe que pouco
+                conhece sobre os sentimentos, as memórias e a importância das pessoas que estiveram ao seu lado. <br>
+                Após a perda de alguém muito importante, ela decide embarcar em uma nova jornada, acompanhada por Fern e
+                Stark, buscando compreender melhor os humanos e os laços que construiu no passado. <br>
+                Ao longo do caminho, Frieren descobre que, mesmo que o tempo passe e as pessoas partam, as lembranças e
+                os momentos compartilhados podem permanecer para sempre. <br>
+                Mais do que uma aventura sobre magia, Frieren é uma história sobre o tempo, a amizade, as lembranças e o
+                verdadeiro significado das relações humanas.</p>
+        </div>
+    </section>
+
+    <section id="curiosidades" class="curiosidades">
+        <div>
+            <h2>Curiosidades sobre a obra:</h2>
+        </div>
+        <div>
+            <article class="dividir">
+                <img class="img1" src="https://i.imgur.com/lyFB4vn.jpg" alt="">
+                <div>
+                    <h3>Frieren adora magias incomuns.</h3>
+                    <p>Ela coleciona feitiços, inclusive alguns bastante simples e curiosos, como magias relacionadas a
+                        atividades cotidianas.</p>
+                </div>
+            </article>
+            <article class="dividir">
+                <img class="img2"
+                    src="https://gdm-universal-media.b-cdn.net/epicstream/c4c78c1ebb2099294ca09a0a76ee02376fee0e58-1600x900.png?width=498"
+                    alt="">
+                <div>
+                    <h3>Frieren possui mais de mil anos.</h3>
+                    <p>Por ser uma elfa, sua percepção sobre o tempo é muito diferente da dos humanos.</p>
+                </div>
+            </article>
+            <article class="dividir">
+                <img class="img3" src="https://i.pinimg.com/736x/5b/a5/8b/5ba58b98522cad23c8e6b6ac6bf486fa.jpg" alt="">
+                <div>
+                    <h3>O anime mistura aventura e reflexão.</h3>
+                    <p>Além das batalhas e da magia, aborda temas como amizade, saudade, passagem do tempo e
+                        amadurecimento.</p>
+                </div>
+        </div>
+    </section>
+
+    <section class="rodape">
+        <footer>
+            <h3>Página Desenvolvida Pelos Alunos do Primeiro Ano de Informática Vespertino : <br>Eliaquim Távora Da
+                Almeida [Matricula: 20261174010004] <br>
+                Alycia vitoria teixeira de almeida [Matricula: 20261174010012] <br>
+                -2026</h3>
+        </footer>
+    </section>
+
+
+</body>
